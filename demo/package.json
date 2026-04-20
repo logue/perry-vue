@@ -1,0 +1,13 @@
+{
+  "name": "perry-vue-demo",
+  "version": "0.1.0",
+  "description": "WorkBench demo using Vue 3 + Pinia compiled to native via Perry",
+  "main": "src/main.ts",
+  "perry": {
+    "packageAliases": {
+      "vue": "perry-vue",
+      "pinia": "perry-vue",
+      "vue-demi": "perry-vue"
+    }
+  }
+}
